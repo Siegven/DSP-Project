@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mt-5">
+    <h1 class="display-3">NSynth Analyzer</h1>
+    <p class="lead">Upload any instrument sound, add noise, and see CNN predictions with spectrogram analysis.</p>
+    <a href="{{ url_for('upload') }}" class="btn btn-success btn-lg mt-4">Get Started</a>
+</div>
+{% endblock %}

@@ -1,0 +1,47 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# === Virtual Environment / Env ===
+venv/
+env/
+.env/
+
+# === Audio Files (large) ===
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# === Model Files ===
+models/
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.onnx
+
+# === Numpy Data / Processed Data ===
+processed_data/
+datasets/
+*.npy
+*.npz
+
+# === Logs ===
+*.log
+
+# === Temporary Files ===
+temp/
+tmp/
+*.tmp
+temp.wav
+
+# === Project-specific generated files ===
+web_app/static/uploads/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
