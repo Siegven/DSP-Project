@@ -23,7 +23,7 @@ def preprocess_nsynth_style(y_audio, sr, duration=4):
     return y_audio
 
 # Load examples.json
-with open(JSON_PATH) as f:
+with open(JSON_PATH, 'r') as f:
     data = json.load(f)
 
 for key, val in data.items():
@@ -34,9 +34,9 @@ for key, val in data.items():
     y_audio = preprocess_nsynth_style(y_audio, sr)
     S = librosa.feature.melspectrogram(y=y_audio, sr=sr, n_mels=128)
     S_db = librosa.power_to_db(S, ref=np.max)
-    S_db_resized = np.resize(S_db, (128,128))
+    S_db_resized = np.resize(S_db, (128, 128))
     X.append(S_db_resized)
-    y.append(val["instrument_family_str"])   # use instrument family as label
+    y.append(val["instrument_family_str"])  # use instrument family as label
 
 X = np.array(X)[..., np.newaxis]
 y = np.array(y)
